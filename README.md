@@ -1,13 +1,15 @@
-# UMKA Films — One-page website prototype
+# UMKA Films UG – Website
 
-Open `index.html` in a browser to preview.
+Responsive one-page website in German based on the approved light-blue/white UMKA Films mockup with the white polar-bear camera mascot.
 
-## Publish free with GitHub Pages
-1. Create a GitHub repository (e.g. `umka-films`).
-2. Upload `index.html`, `styles.css`, and `script.js`.
-3. In Settings → Pages, choose Deploy from a branch, `main`, root.
-4. Test the temporary GitHub Pages URL.
-5. Only after approval, register `umka-films.de` and connect it under Pages → Custom domain.
+## Files
+- `index.html` – page structure and German content
+- `styles.css` – responsive layout and visual styling
+- `script.js` – mobile navigation and current year
+- `assets/` – cropped visual assets from the saved approved design mockup
 
-## Before public launch
-Add verified company details, Impressum, Datenschutzerklärung, real contact details and a working inquiry form. The current CTA uses a placeholder email address. No paid domain or hosting has been purchased.
+## Publish with GitHub Pages
+Upload the contents of this folder to the root of the `umka-films` repository and commit to `main`. GitHub Pages is already configured to deploy from `main` / root.
+
+## Before official launch
+Replace placeholder contact details and add verified company details, Impressum and Datenschutzerklärung. Confirm the contact email address before public business use.
